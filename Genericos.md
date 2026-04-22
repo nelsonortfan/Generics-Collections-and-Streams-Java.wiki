@@ -27,3 +27,9 @@ Entre los beneficios obtenidos podemos encontrar:
 Con Genericos:
 
 <img width="472" height="211" alt="image" src="https://github.com/user-attachments/assets/910649fc-d54e-4b2a-96f7-e6d41e27032b" />
+
+**3. Algoritmos Genéricos:** Implementación de métodos y algoritmos que se pueden reusar cuando se quieran.
+
+Código sin Genérico (Genera sobrecarga de métodos lo cual no es buena practica): 
+
+<img width="1200" height="608" alt="image" src="https://github.com/user-attachments/assets/080693f4-ffe1-4267-9534-b1346e49d169" />
