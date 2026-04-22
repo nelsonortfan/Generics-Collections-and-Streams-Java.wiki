@@ -33,3 +33,19 @@ Con Genericos:
 Código sin Genérico (Genera sobrecarga de métodos lo cual no es buena practica): 
 
 <img width="1200" height="608" alt="image" src="https://github.com/user-attachments/assets/080693f4-ffe1-4267-9534-b1346e49d169" />
+
+## Clase Object
+
+Incluso si usáramos la clase Object, tendríamos que hacer conversiones las cuales no aseguran que no se comentan errores:
+
+Esta clase usa Object como parámetro:
+
+<img width="959" height="376" alt="image" src="https://github.com/user-attachments/assets/2209e0e9-f7ff-4cf3-9f4f-54fc56d1862e" />
+
+Veamos como se tienen que hacer conversiones:
+
+<img width="1099" height="571" alt="image" src="https://github.com/user-attachments/assets/1c24df7e-4b78-401e-8319-c6d58668f18f" />
+
+Pero incluso, al usar la clase **Object** se corre el riesgo de que en el momento de compilation no hay error pero si al estar en runtime:
+
+<img width="1323" height="635" alt="image" src="https://github.com/user-attachments/assets/379665ce-ff5f-4b75-b4cb-eb9bfae0b4bb" />
