@@ -1,0 +1,29 @@
+# Genéricos
+
+Al programar estamos siempre expuestos a tener Bugs en nuestros programas. Algunos de estos Bugs son mas fáciles de detectar que otros y en general se suele tener la clasificación de los Bugs en las siguientes 2 categorías:
+
+**1. Compile Time Errors:** Son mas fáciles de detectar ya que hacen que la aplicación no compile. Pueden ser arreglados fácilmente.
+
+**1. Run Time Errors:** No son fáciles de detectar y la causa raíz puede estar mas allá del actual problema.
+
+Por eso seria ideal que estos errores de Run Time los pudiéramos tener en la categoría de Compile. Para ello usaremos los **Genéricos** que brindan estabilidad al código.  Habilitan clases e Interfaces u otros tipos para ser parámetros cuando se definen clases, interfaces y métodos:
+
+<img width="470" height="195" alt="image" src="https://github.com/user-attachments/assets/5448c018-f429-4d21-9788-977a57b201c7" />
+
+Adicional se puede reusar el código para diferentes entradas. 
+
+<img width="483" height="166" alt="image" src="https://github.com/user-attachments/assets/76bfe590-35ac-412c-99af-5b00cafbf79d" />
+
+## Beneficios de usar Genericos
+
+Entre los beneficios obtenidos podemos encontrar:
+
+**1. Check fuerte en el tipado o tipo de datos durante el compilation time:** Si el código viola el tipo de dato esperado, se arroja un error en tiempo de compilación. 
+
+**2. Eliminar el Type Casting:** No es una buena practica hacer casting de variables durante el runtime, es mejor usar Genericos.
+
+<img width="459" height="214" alt="image" src="https://github.com/user-attachments/assets/1e2ae76d-0c89-43ed-a3bf-996d1cb9596f" />
+
+Con Genericos:
+
+<img width="472" height="211" alt="image" src="https://github.com/user-attachments/assets/910649fc-d54e-4b2a-96f7-e6d41e27032b" />
