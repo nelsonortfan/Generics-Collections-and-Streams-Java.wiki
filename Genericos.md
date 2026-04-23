@@ -49,3 +49,19 @@ Veamos como se tienen que hacer conversiones:
 Pero incluso, al usar la clase **Object** se corre el riesgo de que en el momento de compilation no hay error pero si al estar en runtime:
 
 <img width="1323" height="635" alt="image" src="https://github.com/user-attachments/assets/379665ce-ff5f-4b75-b4cb-eb9bfae0b4bb" />
+
+## Generico
+
+Ahora cambiamos la clase usando la anotación diamante e indicando una letra o nombre del tipo (Ejemplo: T, E, V, Item, etc):
+
+<img width="1004" height="453" alt="image" src="https://github.com/user-attachments/assets/0e42ff03-97d3-4fff-abbe-e97a874c29de" />
+
+Al probar con diferentes tipos de entrada, vemos que no hay necesidad de hacer Casting de los datos:
+
+<img width="1340" height="653" alt="image" src="https://github.com/user-attachments/assets/e6bb5de3-dc04-429d-875d-c3d62f9666fe" />
+
+Y algo interesante es que en tiempo de escritura del código detecta automáticamente error entre el tipo de datos, lo cual ayuda bastante a reducir Bugs en Runtime:
+
+<img width="1220" height="522" alt="image" src="https://github.com/user-attachments/assets/af9b08c1-091c-4262-8fb2-554d6b640aad" />
+
+
