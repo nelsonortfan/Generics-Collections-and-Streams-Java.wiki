@@ -64,4 +64,4 @@ Y algo interesante es que en tiempo de escritura del código detecta automática
 
 <img width="1220" height="522" alt="image" src="https://github.com/user-attachments/assets/af9b08c1-091c-4262-8fb2-554d6b640aad" />
 
-
+De esta manera aseguramos el código sin errores en el tipo de datos a manejar.
