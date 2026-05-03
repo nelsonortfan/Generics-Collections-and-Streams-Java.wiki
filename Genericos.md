@@ -118,6 +118,18 @@ Y la salida obtenida es:
 
 <img width="363" height="205" alt="image" src="https://github.com/user-attachments/assets/1656b47e-60a6-48de-bcf8-237dc38a435a" />
 
+Finalmente, tenemos también la posibilidad de pasar como parámetro un array de genéricos:
+
+<img width="729" height="426" alt="image" src="https://github.com/user-attachments/assets/a1c82ad9-0e5e-451c-8b37-36bcc3fc6378" />
+
+Al hacer el llamado, podemos pasar varios arreglos como parametro:
+
+<img width="708" height="371" alt="image" src="https://github.com/user-attachments/assets/4362ec48-341f-4423-9ccf-53cc77b1f608" />
+
+La salida obtenida es:
+
+<img width="346" height="322" alt="image" src="https://github.com/user-attachments/assets/90bae409-0770-48d7-b347-43ceb4a8bb4e" />
+
 
 
 
