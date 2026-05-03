@@ -130,7 +130,7 @@ La salida obtenida es:
 
 <img width="346" height="322" alt="image" src="https://github.com/user-attachments/assets/90bae409-0770-48d7-b347-43ceb4a8bb4e" />
 
-
+Algo importante a resaltar, es que los Arrays a pasar deben ser Objetos y no tipos primitivos de Java, ya que Java hace conversión al tipo Object para poder hacer uso de los genéricos. Se mirara mas adelante este tema de seguridad del tipo de dato a pasar.
 
 
 
