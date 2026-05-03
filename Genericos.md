@@ -65,3 +65,20 @@ Y algo interesante es que en tiempo de escritura del código detecta automática
 <img width="1220" height="522" alt="image" src="https://github.com/user-attachments/assets/af9b08c1-091c-4262-8fb2-554d6b640aad" />
 
 De esta manera aseguramos el código sin errores en el tipo de datos a manejar.
+
+### Múltiples Genéricos
+
+Es posible usar mas de 1 genérico, para ello los definimos y los separamos por comas. En este ejemplo la clase tiene 2 genericos:
+
+<img width="1425" height="553" alt="image" src="https://github.com/user-attachments/assets/e5327715-9066-44f3-9dfa-b265ae63ab05" />
+
+Luego podemos inicializar la clase pasando los parámetros específicos que queremos que tome los valores genéricos y vemos el resultado:
+
+<img width="1089" height="478" alt="image" src="https://github.com/user-attachments/assets/37e7eacd-9f90-4fac-add4-c1bebf4cf0dc" />
+
+Veremos el resultado al imprimir el método toString():
+
+<img width="410" height="211" alt="image" src="https://github.com/user-attachments/assets/80659dd0-2b31-4199-b47e-017e889b81ae" />
+
+
+
