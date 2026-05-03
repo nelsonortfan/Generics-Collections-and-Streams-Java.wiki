@@ -96,6 +96,19 @@ La salida obtenida es:
 
 <img width="408" height="218" alt="image" src="https://github.com/user-attachments/assets/79c1aafe-9e64-4c51-86f1-7158e13eb4e9" />
 
+Por supuesto también podemos pasar múltiples parámetros y para ello en la anotación Diamante pasamos los diferentes parámetros:
+
+<img width="702" height="370" alt="image" src="https://github.com/user-attachments/assets/c06c9e4b-649e-4442-9631-67194c965629" />
+
+Y al hacer la prueba podemos ver que se pueden pasar múltiples parámetros:
+
+<img width="755" height="685" alt="image" src="https://github.com/user-attachments/assets/c51ab837-8b48-4285-808f-10c723dcfe6b" />
+
+La salida será:
+
+<img width="374" height="309" alt="image" src="https://github.com/user-attachments/assets/df5515b5-604c-42ca-9a97-416f6c0e80ba" />
+
+
 
 
 
