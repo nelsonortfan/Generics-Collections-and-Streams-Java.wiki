@@ -108,6 +108,16 @@ La salida será:
 
 <img width="374" height="309" alt="image" src="https://github.com/user-attachments/assets/df5515b5-604c-42ca-9a97-416f6c0e80ba" />
 
+También podemos configurar el método para que el tipo de retorno sea igual al genérico, lo cual se especifica después de la anotación Diamante:
+
+<img width="757" height="351" alt="image" src="https://github.com/user-attachments/assets/e73e247e-6e12-4377-9956-c42f3e16b4e3" />
+
+Y la salida obtenida es:
+
+<img width="625" height="492" alt="image" src="https://github.com/user-attachments/assets/971e4d08-3218-4b97-9513-a58209f12bec" />
+
+<img width="363" height="205" alt="image" src="https://github.com/user-attachments/assets/1656b47e-60a6-48de-bcf8-237dc38a435a" />
+
 
 
 
