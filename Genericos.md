@@ -80,5 +80,23 @@ Veremos el resultado al imprimir el método toString():
 
 <img width="410" height="211" alt="image" src="https://github.com/user-attachments/assets/80659dd0-2b31-4199-b47e-017e889b81ae" />
 
+### Metodos Genericos
+
+Podemos definir métodos genéricos pero para ello, necesitamos expresar la notación diamante con el valor del Genérico y este debe ser igual (letra T en este caso) al momento de pasarse como parámetro:
+
+<img width="1036" height="305" alt="image" src="https://github.com/user-attachments/assets/1d4a4f17-9861-4caf-ae45-3411df784b65" />
+
+Algo a tener en cuenta es que a pesar de que en la firma del método se usa **<T>** no significa que es el tipo de dato que se devuelve, solo se usa para indicar que es un método genérico. No confundir con el tipo de retorno.
+
+Al momento de probarlo vemos que podemos pasar como parámetro diferente tipos de datos:
+
+<img width="1095" height="476" alt="image" src="https://github.com/user-attachments/assets/f32e1d40-d29b-415e-bfa4-ca6132672e1d" />
+
+La salida obtenida es:
+
+<img width="408" height="218" alt="image" src="https://github.com/user-attachments/assets/79c1aafe-9e64-4c51-86f1-7158e13eb4e9" />
+
+
+
 
 
