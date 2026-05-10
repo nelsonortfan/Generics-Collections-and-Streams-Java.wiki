@@ -132,6 +132,20 @@ La salida obtenida es:
 
 Algo importante a resaltar, es que los Arrays a pasar deben ser Objetos y no tipos primitivos de Java, ya que Java hace conversión al tipo Object para poder hacer uso de los genéricos. Se mirara mas adelante este tema de seguridad del tipo de dato a pasar.
 
+## Parámetros Bounded Type
+
+A veces queremos restringir los tipos de parámetros que queremos pasar en el tipo de Genérico. Por ejemplo, que un método Genérico solo reciba Números, los cuales pueden ser del tipo ***Integer***, ***float*** o ***double***, lo cual seria solo instancias de la clase *Number* o sus subclases. En ese caso es donde se usan parámetros **Bounded Type**. A su vez, los bounded types permitirá invocar métodos definidos en los bounds.
+
+Para usarlo, trabajamos con la palabra extend sin importar si hace referencia a una Interfaz o a una superclase:
+
+<img width="475" height="286" alt="image" src="https://github.com/user-attachments/assets/89dcd6c2-94d4-4a8b-a25d-f647b0a9763b" />
+
+Y algo importante es que podemos definir múltiples Bounds:
+
+<img width="485" height="285" alt="image" src="https://github.com/user-attachments/assets/ea06aab4-186b-4b6d-8570-6ec0bb4b5783" />
+
+
+
 
 
 
