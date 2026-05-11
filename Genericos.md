@@ -144,8 +144,20 @@ Y algo importante es que podemos definir múltiples Bounds:
 
 <img width="485" height="285" alt="image" src="https://github.com/user-attachments/assets/ea06aab4-186b-4b6d-8570-6ec0bb4b5783" />
 
+En este ejemplo, hemos creado una clase con un método genérico llamado **minimo** que solo acepte los tipos que implementan la interfaz _**Comparable.**_ Al hacerlo, los tipos genéricos que se pasan podrán hacer uso del método **compareTo** de la interfaz ya que la implementan y lo tienen construido:
 
+<img width="735" height="476" alt="image" src="https://github.com/user-attachments/assets/c76b7672-fdd2-455f-a8c9-6ea9af8512c8" />
 
+Si quisiéramos tener una clase que pueda usar ese método genérico, tenemos que hacer que esa clase implemente la interfaz _**Comparable**_ e implementar el método _**compareTo**_como se muestra a continuación: 
 
+<img width="663" height="487" alt="image" src="https://github.com/user-attachments/assets/22397a1e-7b80-46bc-a7f8-c5c7d41eab83" />
+
+Ya luego podríamos llamar al método genérico y hacer las pruebas con los diferentes tipos sobre los cuales podemos trabajar:
+
+<img width="833" height="475" alt="image" src="https://github.com/user-attachments/assets/e6a9b5cf-53d9-435c-8ab6-614bcf815727" />
+
+El resultado seria:
+
+<img width="246" height="191" alt="image" src="https://github.com/user-attachments/assets/a6884fe6-40ba-4077-a60c-5c35dd611b33" />
 
 
