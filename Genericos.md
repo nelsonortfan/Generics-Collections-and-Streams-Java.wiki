@@ -178,12 +178,20 @@ De igual manera, permite que en Java cuando asignamos a un lado el genérico en 
 
 ## Wildcards
 
-Antes de hablar de Wildcards, debemos recordar uno de los principios fundamentales de la Programación Orientada a Objetos y es la Herencia.
+Antes de hablar de Wildcards, debemos recordar uno de los principios fundamentales de la Programación Orientada a Objetos y es la **Herencia**.
 
 En la Herencia, decimos que una clase es un subtipo de otra si están relacionadas mediante la palabra **extends** o **implements**. Tenemos los siguientes ejemplos:
 
 <img width="448" height="152" alt="image" src="https://github.com/user-attachments/assets/4ef38985-7ac6-4420-b6d7-5eddf32856fb" />
 
 Por ejemplo, la clase **Integer** extends a **Number**, por lo que Integer seria un subtype y Number seria un supertype. 
+
+Sin embargo, en los genéricos esta relación no se respeta. Por ejemplo, podemos definir un ArrayList que tenga como objetos un Integer, pero eso no quiere decir que podamos pasar Numbers en esa lista:
+
+<img width="578" height="252" alt="image" src="https://github.com/user-attachments/assets/8dc5519c-f71f-454e-b7c0-080da9c03881" />
+
+Es por esta razón que requerimos de **Wildcards**.
+
+
 
 
