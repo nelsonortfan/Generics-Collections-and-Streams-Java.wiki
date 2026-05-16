@@ -176,4 +176,14 @@ De igual manera, permite que en Java cuando asignamos a un lado el genérico en 
 
 <img width="440" height="193" alt="image" src="https://github.com/user-attachments/assets/be7e5294-dc55-4403-8b32-d2da7c8116be" />
 
+## Wildcards
+
+Antes de hablar de Wildcards, debemos recordar uno de los principios fundamentales de la Programación Orientada a Objetos y es la Herencia.
+
+En la Herencia, decimos que una clase es un subtipo de otra si están relacionadas mediante la palabra **extends** o **implements**. Tenemos los siguientes ejemplos:
+
+<img width="448" height="152" alt="image" src="https://github.com/user-attachments/assets/4ef38985-7ac6-4420-b6d7-5eddf32856fb" />
+
+Por ejemplo, la clase **Integer** extends a **Number**, por lo que Integer seria un subtype y Number seria un supertype. 
+
 
