@@ -160,4 +160,20 @@ El resultado seria:
 
 <img width="246" height="191" alt="image" src="https://github.com/user-attachments/assets/a6884fe6-40ba-4077-a60c-5c35dd611b33" />
 
+### Type Inference
+
+Es la habilidad que tiene el compilador de deducir automáticamente el tipo de parámetros genéricos sin que el programador los especifique explícitamente. El compilador analiza el contexto viendo los argumentos pasados, el tipo de retorno esperado y las asignaciones para saber cual es el tipo de genérico correcto. Esto evita que escribir **<T>** o **<String>** en cada llamada.
+
+En el siguiente ejemplo definimos el siguienete metodo usamos genericos
+
+<img width="460" height="213" alt="image" src="https://github.com/user-attachments/assets/74733186-d874-4777-bfdb-0a7f9bc2c138" />
+
+Una posible asignación es **Serializable** ya que al usar argumentos como **String** y **ArrayList**, ambas clases implementan esa interfaz así que podría ser el tipo de retorno y el tipo de argumento igual:
+
+<img width="489" height="100" alt="image" src="https://github.com/user-attachments/assets/353ad820-a41c-4f52-8a75-e637c351d1a9" />
+
+De igual manera, permite que en Java cuando asignamos a un lado el genérico en los ArrayList, sin tener que volverlo a definir en el diamante **<>**:
+
+<img width="440" height="193" alt="image" src="https://github.com/user-attachments/assets/be7e5294-dc55-4403-8b32-d2da7c8116be" />
+
 
