@@ -192,6 +192,12 @@ Sin embargo, en los genéricos esta relación no se respeta. Por ejemplo, podemo
 
 Es por esta razón que requerimos de **Wildcards**.
 
+Una posible solución seria usar la clase Object como se muestra a continuación para tenerla como Supertype:
+
+<img width="541" height="304" alt="image" src="https://github.com/user-attachments/assets/8c1c2191-fb1c-4bd5-bd9c-8223181e42ff" />
+
+Sin embargo, esto nos daría el problema de que no podríamos insertar nada a la Collection ya que no sabemos el Type del dato que se agregaria.
+
 
 
 
