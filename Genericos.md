@@ -198,6 +198,14 @@ Una posible solución seria usar la clase Object como se muestra a continuación
 
 Sin embargo, esto nos daría el problema de que no podríamos insertar nada a la Collection ya que no sabemos el Type del dato que se agregaria.
 
+Aquí vemos un ejemplo de que si definimos un List de Objects, al usar Integers el compilador no lo va a reconocer a pesar de que la clase Integer extiende de Object:
+
+<img width="554" height="506" alt="image" src="https://github.com/user-attachments/assets/bb053bb6-06ad-47cd-b4cd-25b976976427" />
+
+Para evitar eso, cambiamos **Object** por el simbolo **?** 
+
+<img width="799" height="623" alt="image" src="https://github.com/user-attachments/assets/9a27a64f-7ea2-4451-a4e2-18656b6a3b45" />
+
 
 
 
