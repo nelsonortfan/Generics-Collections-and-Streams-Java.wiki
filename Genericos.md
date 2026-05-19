@@ -222,4 +222,4 @@ Por ende, solo podríamos usar esta configuración para leer ítems:
 
 <img width="631" height="330" alt="image" src="https://github.com/user-attachments/assets/040649c0-8a38-43b1-b706-91458e51a991" />
 
-
+En caso de querer agregar algo, se recomienda mejor trabajar con **Bounded Types**. 
