@@ -206,6 +206,20 @@ Para evitar eso, cambiamos **Object** por el simbolo **?**
 
 <img width="799" height="623" alt="image" src="https://github.com/user-attachments/assets/9a27a64f-7ea2-4451-a4e2-18656b6a3b45" />
 
+Sin embargo, en este caso funciona porque estamos usando la clase **Object** y el método **toString()** que esta en todas las clases, pero si tiene un método especifico fallaría la compilación. Para eso debemos restringir el comodín **?** como veremos a continuación. 
 
+### Upper Bounded Wildcard
+
+Se usa para indicar que queremos trabajar con los subtypes de una clase:
+
+<img width="636" height="217" alt="image" src="https://github.com/user-attachments/assets/dc95be5f-f8c7-4e21-bc1b-bccb26716b3b" />
+
+El único inconveniente, es que como puede ser cualquier subtype, en el momento que queramos agregar algo va a ser difícil para el compilador cual de los elementos subtypes debe ir, por lo que se restringe el agregar un elemento:
+
+<img width="754" height="283" alt="image" src="https://github.com/user-attachments/assets/4fbbd860-932c-4bc4-9783-109b64546f33" />
+
+Por ende, solo podríamos usar esta configuración para leer ítems:
+
+<img width="631" height="330" alt="image" src="https://github.com/user-attachments/assets/040649c0-8a38-43b1-b706-91458e51a991" />
 
 
