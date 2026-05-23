@@ -4,5 +4,6 @@ Tabla de contenido de Paginas
 * Collections
 * Reflection
 * Streams
+* [Estructuras de Datos](https://github.com/nelsonortfan/Generics-Collections-and-Streams-Java/wiki/Genericos)
 
 
