@@ -1,1 +1,1 @@
-[LinkedList]()
+[LinkedList](https://github.com/nelsonortfan/Generics-Collections-and-Streams-Java/wiki/LinkedList)
